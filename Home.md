@@ -1,1 +1,1 @@
-Welcome to the code-test wiki!
+Welcome to the code-test wiki.
